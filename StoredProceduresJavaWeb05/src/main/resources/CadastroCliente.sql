@@ -66,7 +66,7 @@ AS
 		IF(UPPER(@op) = 'D')
 		BEGIN
 			DELETE Cliente WHERE cpf = @cpf
-			SET @msg = 'Cliente CPF '+CAST(@cpf AS VARCHAR(11)) + ' excluido com sucesso!'
+			SET @msg = 'Cliente CPF '+CAST(@cpf AS VARCHAR(11)) + ' excluído com sucesso!'
 		END
 		ELSE IF (UPPER(@op) = 'A')
 		BEGIN
@@ -84,5 +84,6 @@ AS
 	END
 	ELSE
 	BEGIN
-		RAISERROR('CPF invalido.', 16, 1)
+		RAISERROR('CPF inválido.', 16, 1)
 	END
+GO
